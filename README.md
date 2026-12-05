@@ -1,5 +1,7 @@
 **Home** · [Research](/research/) · [Talks](/talks/) · [Conferences](/conferences/)
 
+> This website is under construction. I’m currently adding my research, talks, and conference notes.
+
 I am a master’s student in mathematics at the University of Bonn.
 My interests include derived algebraic geometry, higher category theory and Six functor formalisms.
 
