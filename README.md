@@ -1,5 +1,3 @@
-# vieri-sbandati.github.io
-
 I am a master’s student in mathematics at the University of Bonn.
 My interests include derived algebraic geometry and homotopy theory.
 
